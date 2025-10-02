@@ -1,0 +1,21 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <item
+        android:id="@+id/action_task"
+        android:title="@string/menu_task"
+        android:orderInCategory="100"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_model"
+        android:title="@string/menu_model"
+        android:orderInCategory="101"
+        app:showAsAction="never" />
+
+    <item
+        android:id="@+id/action_cpugpu"
+        android:title="@string/menu_cpugpu"
+        android:orderInCategory="102"
+        app:showAsAction="never" />
+</menu>
